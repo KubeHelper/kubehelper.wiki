@@ -11,7 +11,7 @@ When submitting a pull request:
 
 ### Support
 
-You found a bug, want an improvement or a new feature, use these issues:
+You found a bug, want an improvement or a new feature, use these issues:  
 💥 &nbsp; [Enhancement Request](https://github.com/KubeHelper/kubehelper/issues/new?labels=kind:Enhancement&amp;template=ENHANCEMENT_REQUEST.md)  
 🚀 &nbsp; [New Feature Request](https://github.com/KubeHelper/kubehelper/issues/new?labels=kind:Feature&amp;template=FEATURE_REQUEST.md)  
 🐞 &nbsp; [Bug Report](https://github.com/KubeHelper/kubehelper/issues/new?labels=kind:Bug&amp;template=BUG_REPORT.md)  
