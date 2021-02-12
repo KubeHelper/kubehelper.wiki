@@ -7,7 +7,7 @@
 
 ## Table of Contents
             
-* [KubeHelper overview](https://github.com/KubeHelper/kubehelper/wiki/Home)
+* [KubeHelper overview](#KubeHelper overview)
 * [Installation](https://github.com/KubeHelper/kubehelper/wiki/Installation)
 * [KubeHelper utilities, plugins and shells](https://github.com/KubeHelper/kubehelper/wiki/KubeHelper&#45;utilities,&#45;plugins&#45;and&#45;shells)
 * [Contributing & Development](https://github.com/KubeHelper/kubehelper/wiki/Contributing&#45;&&#45;Development)
