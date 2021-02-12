@@ -50,7 +50,8 @@ are too many pods, the operation may take longer.
 - `Resources:` Search will be performed only on selected resources.  
 - `Clear all:` Kube Helper saves model state. Search results will be saved and visible at the user session. Clear all button, cleanups all data in model and sets model to default state.  
 
-![Search](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/search.png)
+![Search](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/search.png)  
+[Full size screenshot](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/search.png)
 
 ## Ips and Ports
 Search ips and ports on the whole cluster or in a specific namespace for pods and services. Filters and groups results. By click on resource shows detailed information about it.
@@ -58,7 +59,8 @@ Search ips and ports on the whole cluster or in a specific namespace for pods an
 - `Namespace:` If namespace is 'all' then search will be on all namespaces otherwise search will be only in selected namespace.
 - `Clear all:` Kube Helper saves model state. Search results will be saved and visible at the user session. Clear all button, cleanups all data in model and sets model to default state.
 
-![Ips and Ports](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/ips-and-ports.png)
+![Ips and Ports](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/ips-and-ports.png)  
+[Full size screenshot](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/ips-and-ports.png)
 
 ## Security
 Security section has 6 different tabs. Each tab has the same buttons with the same functionality. By clicking on the button in "Raws" column, you can see the original object in the form of Java POJO, YAML OR JSON Formats. Change the font size and stretch the window to full screen.
@@ -81,7 +83,8 @@ Searches for all or namespaced service accounts.
 Searches for all or namespaced pod security policies and shows it values.
 
 ![Security Roles](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/security-roles.png)
-![Security RBACs](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/security-rbacs.png)
+![Security RBACs](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/security-rbacs.png)  
+[Full size screenshots](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/security-roles.png)
 
 
 ## Labels Annotations Selectors
@@ -100,7 +103,8 @@ The search results will be displayed. Filters and groups results.
 Based on the search, labels, selectors and annotations will be aggregated and grouped. By clicking on a grouped object, will be shown in which resources it occurs. Filters and groups results.
 
 ![Labels Annotations Selectors](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/labels.png)
-![Labels Annotations Selectors Grouped](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/labels-grouped.png)
+![Labels Annotations Selectors Grouped](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/labels-grouped.png)  
+[Full size screenshots](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/labels.png)
 
 ## Commands
 The idea of commands section is make KubeHelper expandable for each user individually for his needs. The commands section allows user to execute kubectl and shell commands from bash, sh, zsh, fish and ksh shells.   
@@ -139,7 +143,8 @@ Here you have the opportunity to view all executed commands with their outputs. 
 
 ![Commands](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/commands.png)
 ![Commands Management](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/commands-management.png)
-![Commands History](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/commands-history.png)
+![Commands History](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/commands-history.png)  
+[Full size screenshots](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/commands.png)
 
 ## Cron Jobs
 The idea of cron jobs section is to provide an opportunity to perform permanent regular tasks, do analysis, make security checks, build reports without human intervention according to specified criteria and commands.
@@ -161,7 +166,8 @@ For each cron job, a folder will be created in which reports will be recorded. Y
 * Refresh all reports
 
 ![Cron Jobs](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/cronjobs.png)
-![Cron Jobs Reports](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/cronjobs-reports.png)
+![Cron Jobs Reports](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/cronjobs-reports.png)  
+[Full size screenshots](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/cronjobs.png)
 
 ## Configurations
 The idea of creating a configuration file is to give the user more options for fine-tuning of KubeHelper, as well as the ability to save the state in case of rebooting or deleting the container.   
@@ -179,12 +185,14 @@ The password can be entered in the password entry field and it will be automatic
 
 **A very important note.** The config editor is nothing more than an **`<div contenteditable="true">`**. Therefore, in order to avoid problems with new lines, use the git repository to save and synchronize your config. If you are editing the config file online, from a Configuration Tab, then a new line must be done by pressing the **`Shift+Enter`**, otherwise your file will be not valid.
 
-![Configurations](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/configurations.png)
+![Configurations](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/configurations.png)  
+[Full size screenshot](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/configurations.png)
 
 ## Versions
 KubeHelper includes many different utilities, plugins and shells that you can use to write your commands. This section displays all installed utilities, plugins, their versions, how they are called from the command line and links to their documentation.
 
-![Versions](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/versions.png)
+![Versions](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/versions.png)  
+[Full size screenshot](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/versions.png)
 
 ## Commons
 - `N/A` in search results means that the namespace is not applicable to this type of resource, or this resource is visible to the entire cluster, or simply no value is assigned.
