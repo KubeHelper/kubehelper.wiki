@@ -32,7 +32,7 @@
 ## Dashboard
 Displays common information about cluster. Such as cluster nodes, pods count, memory and cpu capacity for whole cluster. Detailed information about each node and images list and size.
 
-![Dashboard](screenshots/dashboard.png?raw=true)
+![Dashboard](https://github.com/KubeHelper/kubehelper/blob/develop/screenshots/commands-history.png)
 
 ## Search
 Search on the whole cluster or in a specific namespace by keyword and selected resources. The search is also carried out by the contents of the configuration files. Filters and groups results.  
