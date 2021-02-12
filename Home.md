@@ -9,8 +9,8 @@
             
 * [KubeHelper overview](https://github.com/KubeHelper/kubehelper/wiki/Home)
 * [Installation](https://github.com/KubeHelper/kubehelper/wiki/Installation)
-* [KubeHelper utilities, plugins and shells](https://github.com/KubeHelper/kubehelper/wiki/UtilitiesAndPlugins)
-* [Contributing & Development](https://github.com/KubeHelper/kubehelper/wiki/ContributingAndDevelopment)
+* [KubeHelper utilities, plugins and shells](https://github.com/KubeHelper/kubehelper/wiki/KubeHelper utilities, plugins and shells)
+* [Contributing & Development](https://github.com/KubeHelper/kubehelper/wiki/Contributing & Development)
 
 --- 
 

@@ -1,4 +1,3 @@
-# KubeHelper utilities, plugins and shells
 This is a list of utilities and plugins that come preinstalled in KubeHelper.
 
 |Name|Command|Descriptions|Links|

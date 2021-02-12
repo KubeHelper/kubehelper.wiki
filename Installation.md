@@ -1,5 +1,3 @@
-# Installation
-
 ## Helm
 
 KubeHelper can be installed using Helm. It is highly recommended to change the default username and password. 
