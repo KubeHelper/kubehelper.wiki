@@ -90,10 +90,6 @@ terraform destroy -auto-approve -compact-warnings -target=module.infra_kube_help
 
 ## kubectl
 
-[Configure and customize kubectl installation.](https://github.com/KubeHelper/kubehelper/wiki/Installation)
-
-#### Installing KubeHelper with kubectl.
-
 Replace YOUR_NAMESPACE_NAME with your namespace name. ❗&nbsp; Run order is important.
 
 ```shell

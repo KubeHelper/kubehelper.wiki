@@ -3,7 +3,7 @@
 </p>
  
 ---       
-##### KubeHelper - simplifies many daily cluster tasks through a graphical web interface. Search, analysis, run commands, cron jobs, reports, filters, git synchronization and many more.
+##### KubeHelper - simplifies many daily cluster tasks through a web interface. Search, analysis, run commands, cron jobs, reports, filters, git synchronization and many more.
 
 ## Table of Contents
             
