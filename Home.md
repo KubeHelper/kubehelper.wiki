@@ -3,7 +3,7 @@
 </p>
  
 ---       
-##### KubeHelper - simplifies many daily cluster tasks through a graphical web interface. Search, analysis, run commands, cron jobs, reports, filters, git config and many more.
+##### KubeHelper - simplifies many daily cluster tasks through a graphical web interface. Search, analysis, run commands, cron jobs, reports, filters, git synchronization and many more.
 
 ## Table of Contents
             
@@ -38,39 +38,40 @@ Displays common information about cluster. Such as cluster nodes, pods count, me
 
 
 ## Search
-Search on the whole cluster or in a specific namespace by keyword and selected resources. The search is also carried out by the contents of the configuration files. Filters and groups results.  
-By clicking on the button in "Raws" column, you can see the original object in the form of Java POJO, YAML OR JSON Formats. Change the font size and stretch the window to full screen.
+Search through the whole cluster or in a specific namespace by keyword and selected resources. The search is also carried out by the contents of the configuration files. Filters and groups results.  
+By clicking the "Raw/Yaml/Json" button in "Raws" column, you can see the original object in the form of Java POJO, YAML OR JSON Formats. Change the font size and stretch the window to full screen.
 
-- `Namespace:` If namespace is 'all' then search will be on all namespaces otherwise search will be only in selected namespace.  
-- `Skip kube* namespaces:` If namespace is 'all' then search will be on all namespaces except namespaces with prefix 'kube'.
-- `Skip native Env variables:` If Resource "EnvironmentVariable" is selected, then search will be only in Environment Variables which are mit Deployment or other Kubernetes Resource defined. If 
+- `Namespace:` If namespace is 'all' then search will be done on all namespaces otherwise search will be only in selected namespace.  
+- `Skip kube* namespaces:` If namespace is 'all' then search will be done on all namespaces except namespaces with prefix 'kube'.
+- `Skip native Env variables:` If Resource "EnvironmentVariable" is selected, then search will be performed only in Environment Variables which are defined with Deployment or other Kubernetes Resource defined. If 
   deselected then the search will be performed natively on all pods containers. This means that the KubeHelper will take all the environment variables for each container. Keep in mind that if there 
 are too many pods, the operation may take longer.  
 - `Search field:` If the field is empty, then all information from selected resources will be displayed, otherwise KubeHelper will filter all resources by this string.  
 - `Resources:` Search will be performed only on selected resources.  
-- `Clear all:` Kube Helper saves model state. Search results will be saved and visible at the user session. Clear all button, cleanups all data in model and sets model to default state.  
+- `Clear all:` Kube Helper saves model state. Search results will be saved and visible during the user session. Clear all” button cleans up all data in the model and sets the model to the default state.  
 
 ![Search](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/search.png)  
 [Full size screenshot](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/search.png)
 
 ## Ips and Ports
-Search ips and ports on the whole cluster or in a specific namespace for pods and services. Filters and groups results. By click on resource shows detailed information about it.
+Search ips and ports on the whole cluster or in a specific namespace for pods and services. Filters and groups results. By clicking on a resource - a detailed information about it will show.
 
-- `Namespace:` If namespace is 'all' then search will be on all namespaces otherwise search will be only in selected namespace.
-- `Clear all:` Kube Helper saves model state. Search results will be saved and visible at the user session. Clear all button, cleanups all data in model and sets model to default state.
+- `Namespace:` If namespace is 'all' then search will perform on all namespaces otherwise search will be done only in selected namespace.
+- `Clear all:` Kube Helper saves model state. Search results will be saved and visible during the user session. “Clear all” button cleans up all data in the model and sets the model to the default state.
 
 ![Ips and Ports](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/ips-and-ports.png)  
 [Full size screenshot](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/ips-and-ports.png)
 
 ## Security
-Security section has 6 different tabs. Each tab has the same buttons with the same functionality. By clicking on the button in "Raws" column, you can see the original object in the form of Java POJO, YAML OR JSON Formats. Change the font size and stretch the window to full screen.
+Security section has 6 different tabs. Each tab has the same buttons with the same functionality. By clicking on the "Raw/Yaml/Json" button in "Raws" column, you can see the original object in the 
+form of Java POJO, YAML OR JSON Formats. Change the font size and stretch the window to full screen.
 
-- `Namespace:` If namespace is 'all' then search will be on all namespaces otherwise search will be only in selected namespace.
-- `Clear all:` Kube Helper saves model state. Search results will be saved and visible at the user session. Clear all button, cleanups all data in model and sets model to default state.
-- `Skip kube* namespaces:` If namespace is 'all' then search will be on all namespaces except namespaces with prefix 'kube’.
+- `Namespace:` If namespace is 'all' then search will be done on all namespaces otherwise search will be done only in selected namespace.
+- `Clear all:` Kube Helper saves model state. Search results will be saved and visible during the user session. “Clear all” button cleans up all data in the model and sets the model to the default state.
+- `Skip kube* namespaces:` If namespace is 'all' then search will be done on all namespaces except namespaces with prefix 'kube’.
 
 #### Tab Roles: 
-Searches for roles and by click on the role shows it subjects and rules for each verb. Filters and groups roles results.
+When searching by roles, click on the “role” and subjects and rules for each verb will show. Filters and group roles results.
 #### Tab RBAC: 
 Searches for roles, rules and subjects and builds permissions access matrix. Filters and groups results.
 #### Tab Pod Security Contexts: 
@@ -89,13 +90,13 @@ Searches for all or namespaced pod security policies and shows it values.
 
 ## Labels Annotations Selectors
 Search on the whole cluster or in a specific namespace for labels, selectors and annotations and selected resources. Filters and groups results.   
-Some resources too long therefore, instead of all the text, there is a button by clicking on which the entire text of the resource will appear. Filters and groups results.
+Some resources are too long therefore, instead of all the text, there is a button by clicking on which the entire text of the resource will appear. Filters and groups results.
 
-- `Namespace:` If namespace is 'all' then search will be on all namespaces otherwise search will be only in selected namespace.
-- `Skip kube* namespaces:` If namespace is 'all' then search will be on all namespaces except namespaces with prefix 'kube'.
+- `Namespace:` If namespace is 'all' then search will be done on all namespaces otherwise search will be done only in selected namespace.
+- `Skip kube* namespaces:` If namespace is 'all' then search will be done on all namespaces except namespaces with prefix 'kube'.
 - `Skip auto generated hash labels:` Kubernetes generated many labels with hash content. If Resource "Skip auto generated hash labels" is selected, then the search will skip the labels generated by the Kubernetes.
 - `Resources:` Search will be performed only on selected resources.
-- `Clear all:` Kube Helper saves model state. Search results will be saved and visible at the user session. Clear all button, cleanups all data in model and sets model to default state.
+- `Clear all:` Kube Helper saves model state. Search results will be saved and visible during the user session. “Clear all” button cleans up all data in the model and sets the model to the default state.
 
 #### Tab All: 
 The search results will be displayed. Filters and groups results.
@@ -107,17 +108,17 @@ Based on the search, labels, selectors and annotations will be aggregated and gr
 [Full size screenshots](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/labels.png)
 
 ## Commands
-The idea of commands section is make KubeHelper expandable for each user individually for his needs. The commands section allows user to execute kubectl and shell commands from bash, sh, zsh, fish and ksh shells.   
-The ability to create your own commands. Stores their to git repository and view reports about executed commands for a certain period. Also, the table for commands already contains a huge number of predefined commands.
+The idea of the commands section is to make KubeHelper expandable for each user individually for his/her needs. The commands section allows user to execute kubectl and shell commands from bash, sh, zsh, fish and ksh shells.   
+The ability to create your own commands. Stores them to git repository and view reports about executed commands for a certain period. Also, the table for commands already contains a large number of predefined commands.
 
 #### Tab Commands:
-The window divided into 3 parts. In commands table we can search and group predefined and your commands. Commands are already grouped by group and file. By click on command row, command will be appear in two boxes.  
-The command which will be highlighted in blue, you can modify before execution. The final command will be highlighted in red, red highlighted command will be executed from the command line by KubeHelper. These two fields are synchronized. This is done in order to prevent errors that often happen when a command consists more than one line.  
+The window is divided into 3 parts. In the commands table you can search and group predefined commands and your own commands. Commands are already grouped by group and file. By clicking on the command row, the command will appear in two boxes.  
+The command which is highlighted in blue lets you modify before execution. The final command will be highlighted in red, and such red-highlighted commands will be executed from the command line by KubeHelper. These two fields are synchronized. This is done in order to prevent errors that often happen when a command consists of more than one line.  
 
-Very often, to execute a command, you need to indicate in which namespace this or that resource is located. For ease of use, the already defined commands have a variable called `MY_NAMESPACE`, 
+Very often, to execute a command, you need to indicate in which namespace this or that resource is located at. For ease of use, the already defined commands have a variable called `MY_NAMESPACE`, 
 which you will need to replace with the name of your namespace. The combobox `"Namespace"` makes this change automatically. When a namespace is selected in the combobox, the variable
-`MY_NAMESPACE` will be automatically replaced with selected namespace. You can use this variable in your defined commands.  
-Select the shell in which your command should be executed and click execute. The result will be shown in the command output window. The result can be viewed in a full-screen window, as well as reduce or increase the font.
+`MY_NAMESPACE` will be automatically replaced with the selected namespace. You can use this variable in your defined commands.  
+Select the shell in which your command should be executed and click execute. The result will be shown in the command output window. The result can be viewed in a full-screen window, as well as reduced or increased font.
 
 #### Tab Management:
 Here you have the opportunity to create and view all commands that KubeHelper contains in raw format. You can create your own files with commands, delete and edit as well. The predefined commands in KubeHelper are read-only and you cannot change them.
@@ -126,7 +127,8 @@ The `TOML` format was chosen for storing commands. It is very simple and perfect
 
 **A very important note.** The command editor is nothing more than an **`<div contenteditable="true">`**. Therefore, in order to avoid problems with new lines, use the git repository to save and synchronize your commands. If you create a new command from a Commands Management Tab, then a new line must be done by pressing the **`Shift+Enter`**, otherwise your file with commands will be not valid.
 
-- `+` button allow you to create a new file with commands. User defined commands will be stored in container folder `/kubehelper/commands`. You can sync commands by cloning your repository. The folder structure is not important. You can save commands in different directories or subdirectories.   
+- `+` button allow you to create a new file with commands. User defined commands will be stored in the container folder `/kubehelper/commands`. You can sync commands by cloning your repository. The 
+  folder structure is not important. You can save commands in different directories or subdirectories.   
 - `-` button deletes the file with commands.
 - `refresh` button refreshes the commands state. Scans the command folder anew.
 - `save` button saves edited commands file.  
@@ -134,7 +136,7 @@ The `TOML` format was chosen for storing commands. It is very simple and perfect
 KubeHelper automatically scans the `/kubehelper/git` folder for command files and will try to interpret all files with the `toml` extension as command files. KubeHelper scans the `/kubehelper/git` folder down to 10 subdirectories.
 
 #### Tab History:
-Here you have the opportunity to view all executed commands with their outputs. To record the execution of commands every day a new file will be created. The command entry has simple structure and contains from 3 parts: execution time, command and command execution output which are with horizontal dividers separated. At the top right are some handy helper commands.
+Here you have the opportunity to view all executed commands with their outputs. To record the execution of commands every day a new file will be created. The command entry has a simple structure and contains from 3 parts: execution time, command and command execution output All three parts are separated by horizontal dividers. At the top right are some handy helper commands.
 * Reduce or increase font size.
 * Filter commands: show all executed commands, last week, last mont or for last year.
 * Word wrap wraps long lines to the content width.
@@ -150,12 +152,12 @@ Here you have the opportunity to view all executed commands with their outputs. 
 The idea of cron jobs section is to provide an opportunity to perform permanent regular tasks, do analysis, make security checks, build reports without human intervention according to specified criteria and commands.
 
 #### Tab Jobs:
-The window divided into 3 parts. In commands table we can search and group your and predefined commands. Commands are already grouped by group and file. By click on command row, command will be appear in two boxes.  
-The command which will be highlighted in blue, you can modify before execution. The final command will be highlighted in red, red highlighted command will be executed from the command line by KubeHelper. These two fields are synchronized. This is done in order to prevent errors that often happen when a command consists more than one line.  
-After creating cron job, it will appear in a section in which all cron job will be displayed. Cron jobs will be performed in accordance with the cron expression. The execution of each command will be recorded in the corresponding report. Cron jobs can be stopped, started again or completely deleted. After deleting of cron job reports will not be deleted and will be visible for viewing.
+The window is divided into 3 parts. In the commands table you can search and group your and predefined commands. Commands are already grouped by group and file. By clicking on the command row, the command will appear in two boxes.
+The command which is highlighted in blue, can be modified before execution. The final command will be highlighted in red, and such red-highlighted commands will be executed from the command line by KubeHelper. These two fields are synchronized. This is done in order to prevent errors that often happen when a command consists of more than one line.  
+After creating a cron job, it will appear in a section in which all cron job will be displayed. Cron jobs will be performed in accordance with the cron expression. The execution of each command will be recorded in the corresponding report. Cron jobs can be stopped, started again or completely deleted. After deleting the cron job, the reports will not be deleted and will be visible for viewing
 
 - `Cron Job Name:` can contain only: `letters`, `numbers`, `-` and `_`
-- `Cron Expression:` valide cron expression. You can build your cron expression for example using this service: [crontab.guru](https://crontab.guru)
+- `Cron Expression:` valide cron expression. You can build your cron expression for example by using this service: [crontab.guru](https://crontab.guru)
 - `Cron Job Description:` is an optional field.
 - `Shell` with which the command should be executed.
 
@@ -174,10 +176,11 @@ The idea of creating a configuration file is to give the user more options for f
 At the moment, in the configuration file, you can save cron jobs and configuration for the git repository where your commands and this configuration file are stored. The configuration file has a 
 `TOML` format. You can save the config file in your repository.       
 The configuration file should be called `kubehelper-config.toml`. If the `kubehelper-config.toml` file exists in `/kubehelper/git` folder, KubeHelper will read configuration from it.   
-If the file does not exist, then default file will be created and located in the root project directory. KubeHelper scans configuration file for changes every time. This uses the following logic.   
+If the file does not exist, then the default file will be created and located in the root project directory. KubeHelper scans configuration file for changes every time. This uses the following 
+logic.   
 If the cron job is not running, but is marked as active in the configuration file, the cron job will be started. If a cron job does not exist, it will be automatically created.   
-You can also edit the config file in configuration tab. After saving, KubeHelper will automatically apply the changed state. You can also edit cron job execution command, shell and description. 
-Other fields are only read only. The cron job must comply with the validation rules.
+You can also edit the config file in the configuration tab. After saving, KubeHelper will automatically apply the changed state. You can also edit cron job execution command, shell and description. 
+Other fields are just read only. The cron job must comply with the validation rules.
 
 On the top bar, you can add your repository data, clone, pull and push states. If the data for the git repository is entered in the configuration file, the fields will be automatically filled in with them.   
 If you want to enter other data that is not in the configuration file, then first remove the value from the configuration file. Then you will be able to enter any values in the fields.   
@@ -194,7 +197,7 @@ KubeHelper includes many different utilities, plugins and shells that you can us
 ![Versions](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/versions.png)  
 [Full size screenshot](https://github.com/KubeHelper/kubehelper/blob/main/screenshots/versions.png)
 
-## Commons
+## General
 - `N/A` in search results means that the namespace is not applicable to this type of resource, or this resource is visible to the entire cluster, or simply no value is assigned.
 - Each table is customizable. You can change column size, sort values in columns, show/hide one or more columns.
 
@@ -231,7 +234,7 @@ command = """ kubectl get po -o json --all-namespaces |
 ``` 
 
 ### Configuration(kubehelper-config.toml)
-Here's an example of how a config file might / should look like.
+Here's an example of what a config file might / should look like.
 ```toml
 [git]
 url = "https://github.com/KubeHelper/kubehelper.git" #(Optional) - Git url for sync config and commands
